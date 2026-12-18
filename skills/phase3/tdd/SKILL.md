@@ -16,6 +16,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 
 # Test-Driven Development
 
+> For AI-assisted work, use P08/P14/P19 in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md`. Confirm expected behavior with the human domain owner before implementing; never modify an approved test oracle merely to make a test pass. Link red/green evidence and exception paths. This fits the existing vertical-slice workflow.
+
 ## Philosophy
 
 **Core principle**: Tests should verify behavior through public interfaces, not implementation details. Code can change entirely; tests shouldn't.

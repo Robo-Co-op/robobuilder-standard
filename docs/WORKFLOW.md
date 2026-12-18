@@ -105,6 +105,14 @@ Meta:
 - 💡 marks optional skills you don't need on every project.
 - Arrows show typical ordering, but you can jump phases (e.g., Phase 3 → Phase 2 if you discover a missing prototype need).
 
+## DS-930-informed workflow aids
+
+Use [22 prompt cards](DS930-PROMPTS.md) and [5 evidence forms](DS930-CHECKLISTS.md)
+alongside existing skills. A/E support foundation and tool approval; D supports design and
+review; B supports review/ship; C supports incident handling. Human approvals and actual
+technical controls remain project responsibilities. The aids also export with shared docs
+for OpenClaw/Codex.
+
 ## Standard flows
 
 **New feature**: Phase 0.5 → 1 → 2 → 3 → 4 → 5. Use `/robobuilder:playbook-new-feature` for the full guided sequence.

@@ -17,6 +17,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 
 # Setup — Per-Repo Skill Configuration
 
+> For AI-assisted development, consult the A (readiness) and E (limited tool trial) forms before approving project use. The bundled `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md` and `DS930-PROMPTS.md` provide DS-930-informed workflow aids; they do not grant tool/data permission.
+
 Scaffold the per-repo configuration that the engineering skills assume:
 
 - **Issue tracker** — where issues live (GitHub by default; local markdown is also supported out of the box)

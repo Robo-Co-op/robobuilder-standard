@@ -23,6 +23,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 
 # /diff-review — 3-Agent Parallel Review
 
+> For AI-assisted changes, consult P16–P18 in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` and B/D in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md`. Independent review uses the actual diff, approved requirements and evidence, never the maker's assertion alone; an AI review is not human approval.
+
 Review the current branch's diff (vs `main`) with **subagents running in parallel**.
 
 ## Steps

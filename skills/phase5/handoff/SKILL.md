@@ -12,6 +12,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 > - **See Also**: /robobuilder:context-save, /robobuilder:write-a-skill
 > - **Bootcamp**: M3.code.ship
 > - **Origin**: Robo Co-op (Jin Kim)
+>
+> For AI-assisted work, use P22 in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` and C/D in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md` when relevant. Include safe evidence references and pending approvals, not secrets or sensitive raw transcripts.
 
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save it to a path produced by `mktemp -t handoff-XXXXXX.md` (read the file before you write to it).
