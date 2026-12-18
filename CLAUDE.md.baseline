@@ -58,6 +58,16 @@ When building a new product or feature:
 - Cross-AI review major merges with `/diff-review` or `/cross-review`.
 - Don't carry prototype code into production without an explicit refactor decision.
 
+## AI-assisted development guidance
+
+Use the bundled `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` (22 adapted prompt cards) and
+`${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md` (5 evidence forms) for AI-assisted development.
+In OpenClaw/Codex adapters, use the exported shared docs directory. Start with project-approved
+tools and data; keep human-confirmed expectations independent from implementation. Record
+adopted AI outputs and verification without sensitive raw inputs. Prompts do not replace
+technical permission controls or human approvals. Follow the repository's pinned OS and
+applicable client policy; an informative guide is not an accreditation.
+
 ## Error handling
 
 - If the same fix fails twice, change approach and report.

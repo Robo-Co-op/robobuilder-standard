@@ -21,6 +21,8 @@ Playbooks turn the multi-skill workflow from "what do I do next?" into a guided 
 
 ## How
 
+For AI-assisted work, use `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` for phase-specific working prompts and `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md` for readiness (A/E), design (D), and release (B). Before invoking ship, collect B evidence and human approval; shipping is never permission for an agent to directly operate production.
+
 This playbook is a skill that invokes other skills via the Skill tool. At each step, pause for user confirmation before proceeding.
 
 ### Step 1 — Clarify requirements

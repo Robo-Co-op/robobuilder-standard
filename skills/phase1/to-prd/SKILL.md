@@ -12,6 +12,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 > - **See Also**: /robobuilder:grill-me, /robobuilder:to-issues
 > - **Bootcamp**: M3.code.design
 > - **Origin**: Matt Pocock (mattpocock/skills, MIT)
+>
+> For AI-assisted development, consult P01–P11 in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` and D in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md`. Record unknowns rather than deciding them; human owners confirm requirements and expected outcomes.
 
 
 This skill takes the current conversation context and codebase understanding and produces a PRD. Do NOT interview the user — just synthesize what you already know.

@@ -23,6 +23,8 @@ bootcamp_url: https://www.notion.so/Claude-34e5a7e135d2807daec1d83e41d93504
 
 # /cross-review — Multi-Round Multi-Perspective Review
 
+> For AI-assisted changes, consult P16–P18 and B/D in `${CLAUDE_PLUGIN_ROOT}/docs/DS930-PROMPTS.md` and `${CLAUDE_PLUGIN_ROOT}/docs/DS930-CHECKLISTS.md`. Run independent validation within authorized scope and use risk/compute budget limits; do not substitute AI consensus for required human approval.
+
 The heavyweight version of `/diff-review`. Its defining trait: **keep running rounds until there are zero findings**.
 
 ## Steps

@@ -2,6 +2,13 @@
 
 All notable changes to robobuilder.
 
+## [1.12.0] — 2026-12-18
+
+### Added
+- DS-930-informed working references: 22 original prompt cards and five evidence checklist forms, including AI-use records and incident recovery.
+- Linked the references from existing setup, PRD, TDD, review, new-feature (including ship) and handoff skills; shared docs are exported for OpenClaw/Codex.
+- Structural checks for reference completeness and skill discoverability. No new skill command, runtime permission change, or claim of DS-930 certification.
+
 ## [1.11.0] — 2026-11-11
 
 The Robo-Co-op org ran out of GitHub Actions minutes in October. It gets 2,000 free minutes a
